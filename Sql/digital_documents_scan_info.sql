@@ -1,0 +1,16 @@
+create table if not exists digital_documents_scan_info(
+scan_info_id bigint not null,
+document_id varchar(255) null,
+scanner_device_id varchar(255) null,
+scanner_model varchar(255) null,
+scan_resolution_dpi bigint null,
+color_mode varchar(255) null,
+file_format varchar(255) null,
+page_count bigint null,
+ocr_enabled varchar(255) null,
+ocr_language varchar(255) null,
+scan_operator varchar(255) null,
+quality_score varchar(255) null,
+storage_location varchar(255) null,
+status varchar(255) null,
+constraint digital_documents_scan_info_pk primary key(scan_info_id));

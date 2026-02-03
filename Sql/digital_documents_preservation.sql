@@ -1,0 +1,15 @@
+create table if not exists digital_documents_preservation(
+preservation_id bigint not null,
+document_id varchar(255) null,
+preservation_type varchar(255) null,
+preservation_method varchar(255) null,
+preservation_start_string varchar(255) null,
+preservation_end_string varchar(255) null,
+storage_environment varchar(255) null,
+temperature_range varchar(255) null,
+humidity_range varchar(255) null,
+integrity_check_frequency varchar(255) null,
+last_integrity_check_string varchar(255) null,
+preservation_status varchar(255) null,
+responsible_team varchar(255) null,
+constraint digital_documents_preservation_pk primary key(preservation_id));
